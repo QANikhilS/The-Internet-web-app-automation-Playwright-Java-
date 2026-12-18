@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite" parallel="tests"  thread-count="2">
+
+	 <listeners> 
+	      <listener class-name="com.Internet.Utilities.ExtentReportListener"/> 
+	 </listeners> 
+
+	<test name="Add and Delete Test">
+		<parameter name="os" value="windows" />
+		<parameter name="browser" value="chrome" />
+		<classes>
+			<class name="com.Internet.Tests.AddDeleteTests" />
+		</classes>
+	</test>
+
+	<test name="Drop Down Test">
+		<parameter name="os" value="windows" />
+		<parameter name="browser" value="chrome" />
+		<classes>
+			<class name="com.Internet.Tests.DropDownTest" />
+		</classes>
+	</test>
+
+	<test name="Advanced iframe Test">
+		<parameter name="os" value="windows" />
+		<parameter name="browser" value="chrome" />
+		<classes>
+	<class name="com.Internet.Tests.AdvancedIFrameTests" />		</classes>
+	</test>
+
+	<test name="Advanced shadow DOM elements Test">
+		<parameter name="os" value="windows" />
+		<parameter name="browser" value="chrome" />
+		<classes>
+	<class name="com.Internet.Tests.AdvancedShadowDomElementTests" />
+			</classes>
+	</test>
+
+	<!-- Test -->
+</suite>
+<!-- Suite -->

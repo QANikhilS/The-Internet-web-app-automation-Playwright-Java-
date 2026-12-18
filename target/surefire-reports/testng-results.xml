@@ -1,0 +1,358 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="10" passed="9" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-18T23:48:11 IST" name="Suite" finished-at="2026-12-18T23:48:56 IST" duration-ms="44972">
+    <groups>
+      <group name="regression">
+        <method signature="AddDeleteTests.verifyAddElementFunctionality()[pri:0, instance:com.Internet.Tests.AddDeleteTests@1e097d59]" name="verifyAddElementFunctionality" class="com.Internet.Tests.AddDeleteTests"/>
+        <method signature="AddDeleteTests.verifyDeleteElementFunctionality()[pri:0, instance:com.Internet.Tests.AddDeleteTests@1e097d59]" name="verifyDeleteElementFunctionality" class="com.Internet.Tests.AddDeleteTests"/>
+        <method signature="DropDownTest.openDropdownPage()[pri:0, instance:com.Internet.Tests.DropDownTest@7d1cfb8b]" name="openDropdownPage" class="com.Internet.Tests.DropDownTest"/>
+        <method signature="DropDownTest.verifyOptionSelectionUsingValue()[pri:0, instance:com.Internet.Tests.DropDownTest@7d1cfb8b]" name="verifyOptionSelectionUsingValue" class="com.Internet.Tests.DropDownTest"/>
+        <method signature="DropDownTest.verifyOptionSelectionUsingVisibleText()[pri:0, instance:com.Internet.Tests.DropDownTest@7d1cfb8b]" name="verifyOptionSelectionUsingVisibleText" class="com.Internet.Tests.DropDownTest"/>
+        <method signature="AdvancedIFrameTests.openAdvancedIframePage()[pri:1, instance:com.Internet.Tests.AdvancedIFrameTests@34f22f9d]" name="openAdvancedIframePage" class="com.Internet.Tests.AdvancedIFrameTests"/>
+        <method signature="AdvancedIFrameTests.verifySandboxFrameButton()[pri:2, instance:com.Internet.Tests.AdvancedIFrameTests@34f22f9d]" name="verifySandboxFrameButton" class="com.Internet.Tests.AdvancedIFrameTests"/>
+        <method signature="AdvancedShadowDomElementTests.openDropdownPage()[pri:1, instance:com.Internet.Tests.AdvancedShadowDomElementTests@1b7c473a]" name="openDropdownPage" class="com.Internet.Tests.AdvancedShadowDomElementTests"/>
+        <method signature="AdvancedShadowDomElementTests.handleShadowRootElement()[pri:2, instance:com.Internet.Tests.AdvancedShadowDomElementTests@1b7c473a]" name="handleShadowRootElement" class="com.Internet.Tests.AdvancedShadowDomElementTests"/>
+      </group> <!-- regression -->
+      <group name="smoke">
+        <method signature="AddDeleteTests.verifyAddDeleteElementPageIsOpened()[pri:0, instance:com.Internet.Tests.AddDeleteTests@1e097d59]" name="verifyAddDeleteElementPageIsOpened" class="com.Internet.Tests.AddDeleteTests"/>
+        <method signature="AddDeleteTests.verifyAddElementFunctionality()[pri:0, instance:com.Internet.Tests.AddDeleteTests@1e097d59]" name="verifyAddElementFunctionality" class="com.Internet.Tests.AddDeleteTests"/>
+        <method signature="DropDownTest.verifyOptionSelectionUsingValue()[pri:0, instance:com.Internet.Tests.DropDownTest@7d1cfb8b]" name="verifyOptionSelectionUsingValue" class="com.Internet.Tests.DropDownTest"/>
+        <method signature="DropDownTest.verifyOptionSelectionUsingVisibleText()[pri:0, instance:com.Internet.Tests.DropDownTest@7d1cfb8b]" name="verifyOptionSelectionUsingVisibleText" class="com.Internet.Tests.DropDownTest"/>
+        <method signature="AdvancedIFrameTests.verifySandboxFrameButton()[pri:2, instance:com.Internet.Tests.AdvancedIFrameTests@34f22f9d]" name="verifySandboxFrameButton" class="com.Internet.Tests.AdvancedIFrameTests"/>
+        <method signature="AdvancedShadowDomElementTests.handleShadowRootElement()[pri:2, instance:com.Internet.Tests.AdvancedShadowDomElementTests@1b7c473a]" name="handleShadowRootElement" class="com.Internet.Tests.AdvancedShadowDomElementTests"/>
+      </group> <!-- smoke -->
+    </groups>
+    <test started-at="2026-12-18T23:48:11 IST" name="Add and Delete Test" finished-at="2026-12-18T23:48:41 IST" duration-ms="30540">
+      <class name="com.Internet.Tests.AddDeleteTests">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:com.Internet.Tests.AddDeleteTests@1e097d59]" started-at="2026-12-18T23:48:11 IST" name="setup" finished-at="2026-12-18T23:48:25 IST" duration-ms="14163" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="openAddDeleteElementPage()[pri:0, instance:com.Internet.Tests.AddDeleteTests@1e097d59]" started-at="2026-12-18T23:48:25 IST" name="openAddDeleteElementPage" finished-at="2026-12-18T23:48:26 IST" duration-ms="900" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openAddDeleteElementPage -->
+        <test-method signature="verifyAddDeleteElementPageIsOpened()[pri:0, instance:com.Internet.Tests.AddDeleteTests@1e097d59]" started-at="2026-12-18T23:48:26 IST" name="verifyAddDeleteElementPageIsOpened" finished-at="2026-12-18T23:48:26 IST" duration-ms="54" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAddDeleteElementPageIsOpened -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.Internet.Tests.AddDeleteTests@1e097d59]" started-at="2026-12-18T23:48:26 IST" name="tearDown" finished-at="2026-12-18T23:48:27 IST" duration-ms="1036" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:com.Internet.Tests.AddDeleteTests@1e097d59]" started-at="2026-12-18T23:48:27 IST" name="setup" finished-at="2026-12-18T23:48:34 IST" duration-ms="7012" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="openAddDeleteElementPage()[pri:0, instance:com.Internet.Tests.AddDeleteTests@1e097d59]" started-at="2026-12-18T23:48:34 IST" name="openAddDeleteElementPage" finished-at="2026-12-18T23:48:35 IST" duration-ms="578" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openAddDeleteElementPage -->
+        <test-method signature="verifyAddElementFunctionality()[pri:0, instance:com.Internet.Tests.AddDeleteTests@1e097d59]" started-at="2026-12-18T23:48:35 IST" name="verifyAddElementFunctionality" finished-at="2026-12-18T23:48:35 IST" duration-ms="147" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAddElementFunctionality -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.Internet.Tests.AddDeleteTests@1e097d59]" started-at="2026-12-18T23:48:35 IST" name="tearDown" finished-at="2026-12-18T23:48:36 IST" duration-ms="668" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:com.Internet.Tests.AddDeleteTests@1e097d59]" started-at="2026-12-18T23:48:36 IST" name="setup" finished-at="2026-12-18T23:48:40 IST" duration-ms="4421" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="openAddDeleteElementPage()[pri:0, instance:com.Internet.Tests.AddDeleteTests@1e097d59]" started-at="2026-12-18T23:48:40 IST" name="openAddDeleteElementPage" finished-at="2026-12-18T23:48:41 IST" duration-ms="664" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openAddDeleteElementPage -->
+        <test-method signature="verifyDeleteElementFunctionality()[pri:0, instance:com.Internet.Tests.AddDeleteTests@1e097d59]" started-at="2026-12-18T23:48:41 IST" name="verifyDeleteElementFunctionality" finished-at="2026-12-18T23:48:41 IST" duration-ms="234" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyDeleteElementFunctionality -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.Internet.Tests.AddDeleteTests@1e097d59]" started-at="2026-12-18T23:48:41 IST" name="tearDown" finished-at="2026-12-18T23:48:41 IST" duration-ms="555" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.Internet.Tests.AddDeleteTests -->
+    </test> <!-- Add and Delete Test -->
+    <test started-at="2026-12-18T23:48:11 IST" name="Drop Down Test" finished-at="2026-12-18T23:48:43 IST" duration-ms="31719">
+      <class name="com.Internet.Tests.DropDownTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:com.Internet.Tests.DropDownTest@7d1cfb8b]" started-at="2026-12-18T23:48:11 IST" name="setup" finished-at="2026-12-18T23:48:25 IST" duration-ms="14353" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="openDropDownPage()[pri:0, instance:com.Internet.Tests.DropDownTest@7d1cfb8b]" started-at="2026-12-18T23:48:25 IST" name="openDropDownPage" finished-at="2026-12-18T23:48:26 IST" duration-ms="714" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openDropDownPage -->
+        <test-method signature="openDropdownPage()[pri:0, instance:com.Internet.Tests.DropDownTest@7d1cfb8b]" started-at="2026-12-18T23:48:26 IST" name="openDropdownPage" finished-at="2026-12-18T23:48:26 IST" duration-ms="59" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openDropdownPage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.Internet.Tests.DropDownTest@7d1cfb8b]" started-at="2026-12-18T23:48:26 IST" name="tearDown" finished-at="2026-12-18T23:48:27 IST" duration-ms="1141" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:com.Internet.Tests.DropDownTest@7d1cfb8b]" started-at="2026-12-18T23:48:27 IST" name="setup" finished-at="2026-12-18T23:48:35 IST" duration-ms="7768" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="openDropDownPage()[pri:0, instance:com.Internet.Tests.DropDownTest@7d1cfb8b]" started-at="2026-12-18T23:48:35 IST" name="openDropDownPage" finished-at="2026-12-18T23:48:36 IST" duration-ms="575" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openDropDownPage -->
+        <test-method signature="verifyOptionSelectionUsingValue()[pri:0, instance:com.Internet.Tests.DropDownTest@7d1cfb8b]" started-at="2026-12-18T23:48:36 IST" name="verifyOptionSelectionUsingValue" finished-at="2026-12-18T23:48:36 IST" duration-ms="90" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyOptionSelectionUsingValue -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.Internet.Tests.DropDownTest@7d1cfb8b]" started-at="2026-12-18T23:48:36 IST" name="tearDown" finished-at="2026-12-18T23:48:36 IST" duration-ms="469" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:com.Internet.Tests.DropDownTest@7d1cfb8b]" started-at="2026-12-18T23:48:36 IST" name="setup" finished-at="2026-12-18T23:48:41 IST" duration-ms="5291" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="openDropDownPage()[pri:0, instance:com.Internet.Tests.DropDownTest@7d1cfb8b]" started-at="2026-12-18T23:48:41 IST" name="openDropDownPage" finished-at="2026-12-18T23:48:42 IST" duration-ms="533" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openDropDownPage -->
+        <test-method signature="verifyOptionSelectionUsingVisibleText()[pri:0, instance:com.Internet.Tests.DropDownTest@7d1cfb8b]" started-at="2026-12-18T23:48:42 IST" name="verifyOptionSelectionUsingVisibleText" finished-at="2026-12-18T23:48:42 IST" duration-ms="69" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyOptionSelectionUsingVisibleText -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.Internet.Tests.DropDownTest@7d1cfb8b]" started-at="2026-12-18T23:48:42 IST" name="tearDown" finished-at="2026-12-18T23:48:43 IST" duration-ms="558" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.Internet.Tests.DropDownTest -->
+    </test> <!-- Drop Down Test -->
+    <test started-at="2026-12-18T23:48:42 IST" name="Advanced iframe Test" finished-at="2026-12-18T23:48:54 IST" duration-ms="12234">
+      <class name="com.Internet.Tests.AdvancedIFrameTests">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:com.Internet.Tests.AdvancedIFrameTests@34f22f9d]" started-at="2026-12-18T23:48:42 IST" name="setup" finished-at="2026-12-18T23:48:46 IST" duration-ms="4538" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="openAddAdvancedIFramePage()[pri:0, instance:com.Internet.Tests.AdvancedIFrameTests@34f22f9d]" started-at="2026-12-18T23:48:46 IST" name="openAddAdvancedIFramePage" finished-at="2026-12-18T23:48:47 IST" duration-ms="686" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openAddAdvancedIFramePage -->
+        <test-method signature="openAdvancedIframePage()[pri:1, instance:com.Internet.Tests.AdvancedIFrameTests@34f22f9d]" started-at="2026-12-18T23:48:47 IST" name="openAdvancedIframePage" finished-at="2026-12-18T23:48:47 IST" duration-ms="5" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openAdvancedIframePage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.Internet.Tests.AdvancedIFrameTests@34f22f9d]" started-at="2026-12-18T23:48:47 IST" name="tearDown" finished-at="2026-12-18T23:48:47 IST" duration-ms="655" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:com.Internet.Tests.AdvancedIFrameTests@34f22f9d]" started-at="2026-12-18T23:48:47 IST" name="setup" finished-at="2026-12-18T23:48:52 IST" duration-ms="4441" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="openAddAdvancedIFramePage()[pri:0, instance:com.Internet.Tests.AdvancedIFrameTests@34f22f9d]" started-at="2026-12-18T23:48:52 IST" name="openAddAdvancedIFramePage" finished-at="2026-12-18T23:48:52 IST" duration-ms="568" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openAddAdvancedIFramePage -->
+        <test-method signature="verifySandboxFrameButton()[pri:2, instance:com.Internet.Tests.AdvancedIFrameTests@34f22f9d]" started-at="2026-12-18T23:48:52 IST" name="verifySandboxFrameButton" finished-at="2026-12-18T23:48:53 IST" duration-ms="766" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySandboxFrameButton -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.Internet.Tests.AdvancedIFrameTests@34f22f9d]" started-at="2026-12-18T23:48:53 IST" name="tearDown" finished-at="2026-12-18T23:48:54 IST" duration-ms="553" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.Internet.Tests.AdvancedIFrameTests -->
+    </test> <!-- Advanced iframe Test -->
+    <test started-at="2026-12-18T23:48:43 IST" name="Advanced shadow DOM elements Test" finished-at="2026-12-18T23:48:56 IST" duration-ms="13246">
+      <class name="com.Internet.Tests.AdvancedShadowDomElementTests">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:com.Internet.Tests.AdvancedShadowDomElementTests@1b7c473a]" started-at="2026-12-18T23:48:43 IST" name="setup" finished-at="2026-12-18T23:48:48 IST" duration-ms="5210" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="openAdvancedShadowDomPage()[pri:0, instance:com.Internet.Tests.AdvancedShadowDomElementTests@1b7c473a]" started-at="2026-12-18T23:48:48 IST" name="openAdvancedShadowDomPage" finished-at="2026-12-18T23:48:48 IST" duration-ms="503" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openAdvancedShadowDomPage -->
+        <test-method signature="openDropdownPage()[pri:1, instance:com.Internet.Tests.AdvancedShadowDomElementTests@1b7c473a]" started-at="2026-12-18T23:48:48 IST" name="openDropdownPage" finished-at="2026-12-18T23:48:48 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openDropdownPage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.Internet.Tests.AdvancedShadowDomElementTests@1b7c473a]" started-at="2026-12-18T23:48:48 IST" name="tearDown" finished-at="2026-12-18T23:48:49 IST" duration-ms="498" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:com.Internet.Tests.AdvancedShadowDomElementTests@1b7c473a]" started-at="2026-12-18T23:48:49 IST" name="setup" finished-at="2026-12-18T23:48:54 IST" duration-ms="5226" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="openAdvancedShadowDomPage()[pri:0, instance:com.Internet.Tests.AdvancedShadowDomElementTests@1b7c473a]" started-at="2026-12-18T23:48:54 IST" name="openAdvancedShadowDomPage" finished-at="2026-12-18T23:48:55 IST" duration-ms="587" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openAdvancedShadowDomPage -->
+        <test-method signature="handleShadowRootElement()[pri:2, instance:com.Internet.Tests.AdvancedShadowDomElementTests@1b7c473a]" started-at="2026-12-18T23:48:55 IST" name="handleShadowRootElement" finished-at="2026-12-18T23:48:55 IST" duration-ms="461" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at org.testng.Assert.assertTrue(Assert.java:67)
+at com.Internet.Tests.AdvancedShadowDomElementTests.handleShadowRootElement(AdvancedShadowDomElementTests.java:28)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:744)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+at java.base/java.lang.Thread.run(Thread.java:1474)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- handleShadowRootElement -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.Internet.Tests.AdvancedShadowDomElementTests@1b7c473a]" started-at="2026-12-18T23:48:55 IST" name="tearDown" finished-at="2026-12-18T23:48:56 IST" duration-ms="468" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.Internet.Tests.AdvancedShadowDomElementTests -->
+    </test> <!-- Advanced shadow DOM elements Test -->
+  </suite> <!-- Suite -->
+</testng-results>
