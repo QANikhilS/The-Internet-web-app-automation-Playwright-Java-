@@ -25,7 +25,7 @@ public class AdvancedShadowDomElementTests extends BaseClass{
 	public void handleShadowRootElement()
 	{
 		advShadowRoot.verifyShadowRootElement();
-		Assert.assertTrue(advShadowRoot.messageAfterClickingShadowDOMelement().equals("You clicked the button in the inner shadow rootXXXXXX"));   //added xxxxx to fail test case.
+		Assert.assertTrue(advShadowRoot.messageAfterClickingShadowDOMelement().equals("You clicked the button in the inner shadow root"));   //added xxxxx to fail test case.
 		 getPage().waitForTimeout(5000);
 	}
 	

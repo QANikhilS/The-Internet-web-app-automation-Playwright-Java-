@@ -87,7 +87,7 @@ public class BaseClass {
 		threadLocalPlaywright.set(playwright);
 
 		// 2. Launch browser
-		LaunchOptions launchOptions = new LaunchOptions().setHeadless(false);
+		LaunchOptions launchOptions = new LaunchOptions().setHeadless(true);
 
 		Browser browser;
 

@@ -25,7 +25,7 @@
       <span class="top-banner-title-font">Test results</span>
       <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
       <br/>
-      <span class="top-banner-font-1">1 suite, 1 failed test</span>
+      <span class="top-banner-font-1">1 suite</span>
     </div> <!-- top-banner-root -->
     <div class="navigator-root">
       <div class="navigator-suite-header">
@@ -39,7 +39,7 @@
         <div class="rounded-window">
           <div class="suite-header light-rounded-window-top">
             <a href="#" panel-name="suite-Suite" class="navigator-link">
-              <span class="suite-name border-failed">Suite</span>
+              <span class="suite-name border-passed">Suite</span>
             </a> <!-- navigator-link -->
           </div> <!-- suite-header light-rounded-window-top -->
           <div class="navigator-suite-content">
@@ -92,21 +92,7 @@
               <div class="suite-section-content">
                 <ul>
                   <li>
-                    <span class="method-stats">10 methods, 1 failed,   9 passed</span>
-                  </li>
-                  <li>
-                    <span class="method-list-title failed">Failed methods</span>
-                    <span class="show-or-hide-methods failed">
-                      <a href="#" panel-name="suite-Suite" class="hide-methods failed suite-Suite"> (hide)</a> <!-- hide-methods failed suite-Suite -->
-                      <a href="#" panel-name="suite-Suite" class="show-methods failed suite-Suite"> (show)</a> <!-- show-methods failed suite-Suite -->
-                    </span>
-                    <div class="method-list-content failed suite-Suite">
-                      <span>
-                        <img src="failed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Suite" title="com.Internet.Tests.AdvancedShadowDomElementTests" class="method navigator-link" hash-for-method="handleShadowRootElement">handleShadowRootElement</a> <!-- method navigator-link -->
-                      </span>
-                      <br/>
-                    </div> <!-- method-list-content failed suite-Suite -->
+                    <span class="method-stats">10 methods,   10 passed</span>
                   </li>
                   <li>
                     <span class="method-list-title passed">Passed methods</span>
@@ -115,6 +101,11 @@
                       <a href="#" panel-name="suite-Suite" class="show-methods passed suite-Suite"> (show)</a> <!-- show-methods passed suite-Suite -->
                     </span>
                     <div class="method-list-content passed suite-Suite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="com.Internet.Tests.AdvancedShadowDomElementTests" class="method navigator-link" hash-for-method="handleShadowRootElement">handleShadowRootElement</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
                       <span>
                         <img src="passed.png" width="3%"/>
                         <a href="#" panel-name="suite-Suite" title="com.Internet.Tests.AdvancedIFrameTests" class="method navigator-link" hash-for-method="openAdvancedIframePage">openAdvancedIframePage</a> <!-- method navigator-link -->
@@ -172,30 +163,6 @@
     <div class="wrapper">
       <div class="main-panel-root">
         <div panel-name="suite-Suite" class="panel Suite">
-          <div class="suite-Suite-class-failed">
-            <div class="main-panel-header rounded-window-top">
-              <img src="failed.png"/>
-              <span class="class-name">com.Internet.Tests.AdvancedShadowDomElementTests</span>
-            </div> <!-- main-panel-header rounded-window-top -->
-            <div class="main-panel-content rounded-window-bottom">
-              <div class="method">
-                <div class="method-content">
-                  <a name="handleShadowRootElement">
-                  </a> <!-- handleShadowRootElement -->
-                  <span class="method-name">handleShadowRootElement</span>
-                  <div class="stack-trace">java.lang.AssertionError: expected [true] but found [false]
-	at com.Internet.Tests.AdvancedShadowDomElementTests.handleShadowRootElement(AdvancedShadowDomElementTests.java:28)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
-	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
-	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
-	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
-	at java.base/java.lang.Thread.run(Thread.java:1474)
-... Removed 19 stack frames
-</div> <!-- stack-trace -->
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-            </div> <!-- main-panel-content rounded-window-bottom -->
-          </div> <!-- suite-Suite-class-failed -->
           <div class="suite-Suite-class-passed">
             <div class="main-panel-header rounded-window-top">
               <img src="passed.png"/>
@@ -221,9 +188,45 @@
           <div class="suite-Suite-class-passed">
             <div class="main-panel-header rounded-window-top">
               <img src="passed.png"/>
+              <span class="class-name">com.Internet.Tests.AddDeleteTests</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyAddDeleteElementPageIsOpened">
+                  </a> <!-- verifyAddDeleteElementPageIsOpened -->
+                  <span class="method-name">verifyAddDeleteElementPageIsOpened</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyAddElementFunctionality">
+                  </a> <!-- verifyAddElementFunctionality -->
+                  <span class="method-name">verifyAddElementFunctionality</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyDeleteElementFunctionality">
+                  </a> <!-- verifyDeleteElementFunctionality -->
+                  <span class="method-name">verifyDeleteElementFunctionality</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
               <span class="class-name">com.Internet.Tests.AdvancedShadowDomElementTests</span>
             </div> <!-- main-panel-header rounded-window-top -->
             <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="handleShadowRootElement">
+                  </a> <!-- handleShadowRootElement -->
+                  <span class="method-name">handleShadowRootElement</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
               <div class="method">
                 <div class="method-content">
                   <a name="openDropdownPage">
@@ -258,35 +261,6 @@
                   <a name="verifyOptionSelectionUsingVisibleText">
                   </a> <!-- verifyOptionSelectionUsingVisibleText -->
                   <span class="method-name">verifyOptionSelectionUsingVisibleText</span>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-            </div> <!-- main-panel-content rounded-window-bottom -->
-          </div> <!-- suite-Suite-class-passed -->
-          <div class="suite-Suite-class-passed">
-            <div class="main-panel-header rounded-window-top">
-              <img src="passed.png"/>
-              <span class="class-name">com.Internet.Tests.AddDeleteTests</span>
-            </div> <!-- main-panel-header rounded-window-top -->
-            <div class="main-panel-content rounded-window-bottom">
-              <div class="method">
-                <div class="method-content">
-                  <a name="verifyAddDeleteElementPageIsOpened">
-                  </a> <!-- verifyAddDeleteElementPageIsOpened -->
-                  <span class="method-name">verifyAddDeleteElementPageIsOpened</span>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-              <div class="method">
-                <div class="method-content">
-                  <a name="verifyAddElementFunctionality">
-                  </a> <!-- verifyAddElementFunctionality -->
-                  <span class="method-name">verifyAddElementFunctionality</span>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-              <div class="method">
-                <div class="method-content">
-                  <a name="verifyDeleteElementFunctionality">
-                  </a> <!-- verifyDeleteElementFunctionality -->
-                  <span class="method-name">verifyDeleteElementFunctionality</span>
                 </div> <!-- method-content -->
               </div> <!-- method -->
             </div> <!-- main-panel-content rounded-window-bottom -->
@@ -444,50 +418,50 @@ data.addColumn('string', 'Class');
 data.addColumn('number', 'Time (ms)');
 data.addRows(10);
 data.setCell(0, 0, 0)
-data.setCell(0, 1, 'verifySandboxFrameButton')
-data.setCell(0, 2, 'com.Internet.Tests.AdvancedIFrameTests')
-data.setCell(0, 3, 766);
+data.setCell(0, 1, 'handleShadowRootElement')
+data.setCell(0, 2, 'com.Internet.Tests.AdvancedShadowDomElementTests')
+data.setCell(0, 3, 5146);
 data.setCell(1, 0, 1)
-data.setCell(1, 1, 'handleShadowRootElement')
-data.setCell(1, 2, 'com.Internet.Tests.AdvancedShadowDomElementTests')
-data.setCell(1, 3, 461);
+data.setCell(1, 1, 'verifySandboxFrameButton')
+data.setCell(1, 2, 'com.Internet.Tests.AdvancedIFrameTests')
+data.setCell(1, 3, 479);
 data.setCell(2, 0, 2)
 data.setCell(2, 1, 'verifyDeleteElementFunctionality')
 data.setCell(2, 2, 'com.Internet.Tests.AddDeleteTests')
-data.setCell(2, 3, 234);
+data.setCell(2, 3, 165);
 data.setCell(3, 0, 3)
 data.setCell(3, 1, 'verifyAddElementFunctionality')
 data.setCell(3, 2, 'com.Internet.Tests.AddDeleteTests')
-data.setCell(3, 3, 147);
+data.setCell(3, 3, 96);
 data.setCell(4, 0, 4)
 data.setCell(4, 1, 'verifyOptionSelectionUsingValue')
 data.setCell(4, 2, 'com.Internet.Tests.DropDownTest')
-data.setCell(4, 3, 90);
+data.setCell(4, 3, 50);
 data.setCell(5, 0, 5)
 data.setCell(5, 1, 'verifyOptionSelectionUsingVisibleText')
 data.setCell(5, 2, 'com.Internet.Tests.DropDownTest')
-data.setCell(5, 3, 69);
+data.setCell(5, 3, 40);
 data.setCell(6, 0, 6)
 data.setCell(6, 1, 'openDropdownPage')
 data.setCell(6, 2, 'com.Internet.Tests.DropDownTest')
-data.setCell(6, 3, 59);
+data.setCell(6, 3, 31);
 data.setCell(7, 0, 7)
 data.setCell(7, 1, 'verifyAddDeleteElementPageIsOpened')
 data.setCell(7, 2, 'com.Internet.Tests.AddDeleteTests')
-data.setCell(7, 3, 54);
+data.setCell(7, 3, 24);
 data.setCell(8, 0, 8)
 data.setCell(8, 1, 'openAdvancedIframePage')
 data.setCell(8, 2, 'com.Internet.Tests.AdvancedIFrameTests')
-data.setCell(8, 3, 5);
+data.setCell(8, 3, 1);
 data.setCell(9, 0, 9)
 data.setCell(9, 1, 'openDropdownPage')
 data.setCell(9, 2, 'com.Internet.Tests.AdvancedShadowDomElementTests')
-data.setCell(9, 3, 2);
+data.setCell(9, 3, 1);
 window.suiteTableData['Suite']= { tableData: data, tableDiv: 'times-div-Suite'}
 return data;
 }
               </script>
-              <span class="suite-total-time">Total running time: 31 seconds</span>
+              <span class="suite-total-time">Total running time: 15 seconds</span>
               <div id="times-div-Suite">
               </div> <!-- times-div-Suite -->
             </div> <!-- times-div -->
@@ -525,216 +499,241 @@ return data;
                 <span class="method-name">setup(windows, chrome)</span>
                 <span class="method-start">0 ms</span>
               </div> <!-- configuration-method before -->
+              <div class="configuration-method before">
+                <span class="method-name">openDropDownPage</span>
+                <span class="method-start">7016 ms</span>
+              </div> <!-- configuration-method before -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">com.Internet.Tests.AddDeleteTests</div> <!-- chronological-class-name -->
               <div class="configuration-method before">
                 <span class="method-name">openAddDeleteElementPage</span>
-                <span class="method-start">14177 ms</span>
+                <span class="method-start">7069 ms</span>
               </div> <!-- configuration-method before -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">com.Internet.Tests.DropDownTest</div> <!-- chronological-class-name -->
-              <div class="configuration-method before">
-                <span class="method-name">openDropDownPage</span>
-                <span class="method-start">14354 ms</span>
-              </div> <!-- configuration-method before -->
               <div class="test-method">
                 <span class="method-name">openDropdownPage</span>
-                <span class="method-start">15069 ms</span>
+                <span class="method-start">7441 ms</span>
               </div> <!-- test-method -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">com.Internet.Tests.AddDeleteTests</div> <!-- chronological-class-name -->
               <div class="test-method">
                 <span class="method-name">verifyAddDeleteElementPageIsOpened</span>
-                <span class="method-start">15079 ms</span>
+                <span class="method-start">7448 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-method after">
                 <span class="method-name">tearDown</span>
-                <span class="method-start">15136 ms</span>
+                <span class="method-start">7475 ms</span>
               </div> <!-- configuration-method after -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">com.Internet.Tests.DropDownTest</div> <!-- chronological-class-name -->
               <div class="configuration-method after">
                 <span class="method-name">tearDown</span>
-                <span class="method-start">15150 ms</span>
+                <span class="method-start">7475 ms</span>
               </div> <!-- configuration-method after -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">com.Internet.Tests.AddDeleteTests</div> <!-- chronological-class-name -->
               <div class="configuration-method before">
                 <span class="method-name">setup(windows, chrome)</span>
-                <span class="method-start">16182 ms</span>
+                <span class="method-start">7652 ms</span>
               </div> <!-- configuration-method before -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">com.Internet.Tests.DropDownTest</div> <!-- chronological-class-name -->
               <div class="configuration-method before">
                 <span class="method-name">setup(windows, chrome)</span>
-                <span class="method-start">16293 ms</span>
+                <span class="method-start">7659 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method before">
+                <span class="method-name">openDropDownPage</span>
+                <span class="method-start">10799 ms</span>
               </div> <!-- configuration-method before -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">com.Internet.Tests.AddDeleteTests</div> <!-- chronological-class-name -->
               <div class="configuration-method before">
                 <span class="method-name">openAddDeleteElementPage</span>
-                <span class="method-start">23195 ms</span>
-              </div> <!-- configuration-method before -->
-              <div class="test-method">
-                <span class="method-name">verifyAddElementFunctionality</span>
-                <span class="method-start">23774 ms</span>
-              </div> <!-- test-method -->
-              <div class="configuration-method after">
-                <span class="method-name">tearDown</span>
-                <span class="method-start">23925 ms</span>
-              </div> <!-- configuration-method after -->
-            </div> <!-- chronological-class -->
-            <div class="chronological-class">
-              <div class="chronological-class-name">com.Internet.Tests.DropDownTest</div> <!-- chronological-class-name -->
-              <div class="configuration-method before">
-                <span class="method-name">openDropDownPage</span>
-                <span class="method-start">24067 ms</span>
-              </div> <!-- configuration-method before -->
-            </div> <!-- chronological-class -->
-            <div class="chronological-class">
-              <div class="chronological-class-name">com.Internet.Tests.AddDeleteTests</div> <!-- chronological-class-name -->
-              <div class="configuration-method before">
-                <span class="method-name">setup(windows, chrome)</span>
-                <span class="method-start">24597 ms</span>
+                <span class="method-start">10850 ms</span>
               </div> <!-- configuration-method before -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">com.Internet.Tests.DropDownTest</div> <!-- chronological-class-name -->
               <div class="test-method">
                 <span class="method-name">verifyOptionSelectionUsingValue</span>
-                <span class="method-start">24643 ms</span>
+                <span class="method-start">11236 ms</span>
               </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.Internet.Tests.AddDeleteTests</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">verifyAddElementFunctionality</span>
+                <span class="method-start">11249 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.Internet.Tests.DropDownTest</div> <!-- chronological-class-name -->
               <div class="configuration-method after">
                 <span class="method-name">tearDown</span>
-                <span class="method-start">24735 ms</span>
+                <span class="method-start">11286 ms</span>
               </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.Internet.Tests.AddDeleteTests</div> <!-- chronological-class-name -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">11346 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.Internet.Tests.DropDownTest</div> <!-- chronological-class-name -->
               <div class="configuration-method before">
                 <span class="method-name">setup(windows, chrome)</span>
-                <span class="method-start">25206 ms</span>
+                <span class="method-start">11401 ms</span>
+              </div> <!-- configuration-method before -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.Internet.Tests.AddDeleteTests</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setup(windows, chrome)</span>
+                <span class="method-start">11488 ms</span>
+              </div> <!-- configuration-method before -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.Internet.Tests.DropDownTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">openDropDownPage</span>
+                <span class="method-start">14321 ms</span>
               </div> <!-- configuration-method before -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">com.Internet.Tests.AddDeleteTests</div> <!-- chronological-class-name -->
               <div class="configuration-method before">
                 <span class="method-name">openAddDeleteElementPage</span>
-                <span class="method-start">29019 ms</span>
-              </div> <!-- configuration-method before -->
-              <div class="test-method">
-                <span class="method-name">verifyDeleteElementFunctionality</span>
-                <span class="method-start">29683 ms</span>
-              </div> <!-- test-method -->
-              <div class="configuration-method after">
-                <span class="method-name">tearDown</span>
-                <span class="method-start">29922 ms</span>
-              </div> <!-- configuration-method after -->
-            </div> <!-- chronological-class -->
-            <div class="chronological-class">
-              <div class="chronological-class-name">com.Internet.Tests.DropDownTest</div> <!-- chronological-class-name -->
-              <div class="configuration-method before">
-                <span class="method-name">openDropDownPage</span>
-                <span class="method-start">30497 ms</span>
-              </div> <!-- configuration-method before -->
-            </div> <!-- chronological-class -->
-            <div class="chronological-class">
-              <div class="chronological-class-name">com.Internet.Tests.AdvancedIFrameTests</div> <!-- chronological-class-name -->
-              <div class="configuration-method before">
-                <span class="method-name">setup(windows, chrome)</span>
-                <span class="method-start">30627 ms</span>
+                <span class="method-start">14420 ms</span>
               </div> <!-- configuration-method before -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">com.Internet.Tests.DropDownTest</div> <!-- chronological-class-name -->
               <div class="test-method">
                 <span class="method-name">verifyOptionSelectionUsingVisibleText</span>
-                <span class="method-start">31031 ms</span>
+                <span class="method-start">14692 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-method after">
                 <span class="method-name">tearDown</span>
-                <span class="method-start">31102 ms</span>
+                <span class="method-start">14733 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.Internet.Tests.AddDeleteTests</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">verifyDeleteElementFunctionality</span>
+                <span class="method-start">14787 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.Internet.Tests.AdvancedIFrameTests</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setup(windows, chrome)</span>
+                <span class="method-start">14883 ms</span>
+              </div> <!-- configuration-method before -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.Internet.Tests.AddDeleteTests</div> <!-- chronological-class-name -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">14954 ms</span>
               </div> <!-- configuration-method after -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">com.Internet.Tests.AdvancedShadowDomElementTests</div> <!-- chronological-class-name -->
               <div class="configuration-method before">
                 <span class="method-name">setup(windows, chrome)</span>
-                <span class="method-start">31670 ms</span>
+                <span class="method-start">15082 ms</span>
               </div> <!-- configuration-method before -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">com.Internet.Tests.AdvancedIFrameTests</div> <!-- chronological-class-name -->
               <div class="configuration-method before">
                 <span class="method-name">openAddAdvancedIFramePage</span>
-                <span class="method-start">35165 ms</span>
+                <span class="method-start">17777 ms</span>
               </div> <!-- configuration-method before -->
               <div class="test-method">
                 <span class="method-name">openAdvancedIframePage</span>
-                <span class="method-start">35852 ms</span>
+                <span class="method-start">18111 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-method after">
                 <span class="method-name">tearDown</span>
-                <span class="method-start">35860 ms</span>
+                <span class="method-start">18113 ms</span>
               </div> <!-- configuration-method after -->
-              <div class="configuration-method before">
-                <span class="method-name">setup(windows, chrome)</span>
-                <span class="method-start">36519 ms</span>
-              </div> <!-- configuration-method before -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">com.Internet.Tests.AdvancedShadowDomElementTests</div> <!-- chronological-class-name -->
               <div class="configuration-method before">
                 <span class="method-name">openAdvancedShadowDomPage</span>
-                <span class="method-start">36881 ms</span>
+                <span class="method-start">18155 ms</span>
               </div> <!-- configuration-method before -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.Internet.Tests.AdvancedIFrameTests</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setup(windows, chrome)</span>
+                <span class="method-start">18231 ms</span>
+              </div> <!-- configuration-method before -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.Internet.Tests.AdvancedShadowDomElementTests</div> <!-- chronological-class-name -->
               <div class="test-method">
                 <span class="method-name">openDropdownPage</span>
-                <span class="method-start">37385 ms</span>
+                <span class="method-start">18495 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-method after">
                 <span class="method-name">tearDown</span>
-                <span class="method-start">37391 ms</span>
+                <span class="method-start">18497 ms</span>
               </div> <!-- configuration-method after -->
               <div class="configuration-method before">
                 <span class="method-name">setup(windows, chrome)</span>
-                <span class="method-start">37892 ms</span>
+                <span class="method-start">18629 ms</span>
               </div> <!-- configuration-method before -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">com.Internet.Tests.AdvancedIFrameTests</div> <!-- chronological-class-name -->
               <div class="configuration-method before">
                 <span class="method-name">openAddAdvancedIFramePage</span>
-                <span class="method-start">40961 ms</span>
+                <span class="method-start">21262 ms</span>
               </div> <!-- configuration-method before -->
               <div class="test-method">
                 <span class="method-name">verifySandboxFrameButton</span>
-                <span class="method-start">41530 ms</span>
+                <span class="method-start">21621 ms</span>
               </div> <!-- test-method -->
-              <div class="configuration-method after">
-                <span class="method-name">tearDown</span>
-                <span class="method-start">42297 ms</span>
-              </div> <!-- configuration-method after -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">com.Internet.Tests.AdvancedShadowDomElementTests</div> <!-- chronological-class-name -->
               <div class="configuration-method before">
                 <span class="method-name">openAdvancedShadowDomPage</span>
-                <span class="method-start">43118 ms</span>
+                <span class="method-start">21666 ms</span>
               </div> <!-- configuration-method before -->
               <div class="test-method">
-                <img src="failed.png">
-                </img>
                 <span class="method-name">handleShadowRootElement</span>
-                <span class="method-start">43707 ms</span>
+                <span class="method-start">22000 ms</span>
               </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.Internet.Tests.AdvancedIFrameTests</div> <!-- chronological-class-name -->
               <div class="configuration-method after">
                 <span class="method-name">tearDown</span>
-                <span class="method-start">44445 ms</span>
+                <span class="method-start">22101 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.Internet.Tests.AdvancedShadowDomElementTests</div> <!-- chronological-class-name -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">27148 ms</span>
               </div> <!-- configuration-method after -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->
