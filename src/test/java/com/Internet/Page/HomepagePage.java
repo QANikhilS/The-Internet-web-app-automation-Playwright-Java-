@@ -14,7 +14,6 @@ public class HomepagePage {
 	public HomepagePage(Page page)
 	{
        this.page = page;
-       
 	}
 	
 	//2. Locators for the elements on the page.
@@ -42,7 +41,9 @@ public class HomepagePage {
 	private Locator dropDownPageLocator()
 	{ return this.page.locator("xpath=//ul//li[21]/a");} 	
      
-    
+	private Locator AutoComplete()
+	{ return this.page.getByText("Autocomplete").last();     } 	
+     
 	
 	//3. Page Action methods.
 	public String getHomePageTitle()
@@ -102,4 +103,10 @@ public class HomepagePage {
 		return new DropDownPage(page);
 	}
 
+	public AutocompleteTextBoxPage openAutoCompletePage()
+	{
+		AutoComplete().click();
+		page.waitForURL("**/autocomplete");
+		return new AutocompleteTextBoxPage(page);
+	}
 }

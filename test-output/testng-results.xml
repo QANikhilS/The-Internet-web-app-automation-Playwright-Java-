@@ -1,32 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="10" passed="10" failed="0" skipped="0">
+<testng-results ignored="0" total="2" passed="1" failed="0" skipped="1">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-12-18T21:25:36 IST" name="Suite" finished-at="2026-12-18T21:26:14 IST" duration-ms="38359">
+  <suite started-at="2026-12-21T19:12:38 IST" name="Default suite" finished-at="2026-12-21T19:13:52 IST" duration-ms="74345">
     <groups>
       <group name="regression">
-        <method signature="AddDeleteTests.verifyAddElementFunctionality()[pri:0, instance:com.Internet.Tests.AddDeleteTests@5c7933ad]" name="verifyAddElementFunctionality" class="com.Internet.Tests.AddDeleteTests"/>
-        <method signature="AddDeleteTests.verifyDeleteElementFunctionality()[pri:0, instance:com.Internet.Tests.AddDeleteTests@5c7933ad]" name="verifyDeleteElementFunctionality" class="com.Internet.Tests.AddDeleteTests"/>
-        <method signature="DropDownTest.openDropdownPage()[pri:0, instance:com.Internet.Tests.DropDownTest@15d49048]" name="openDropdownPage" class="com.Internet.Tests.DropDownTest"/>
-        <method signature="DropDownTest.verifyOptionSelectionUsingValue()[pri:0, instance:com.Internet.Tests.DropDownTest@15d49048]" name="verifyOptionSelectionUsingValue" class="com.Internet.Tests.DropDownTest"/>
-        <method signature="DropDownTest.verifyOptionSelectionUsingVisibleText()[pri:0, instance:com.Internet.Tests.DropDownTest@15d49048]" name="verifyOptionSelectionUsingVisibleText" class="com.Internet.Tests.DropDownTest"/>
-        <method signature="AdvancedIFrameTests.openAdvancedIframePage()[pri:1, instance:com.Internet.Tests.AdvancedIFrameTests@3bcd05cb]" name="openAdvancedIframePage" class="com.Internet.Tests.AdvancedIFrameTests"/>
-        <method signature="AdvancedIFrameTests.verifySandboxFrameButton()[pri:2, instance:com.Internet.Tests.AdvancedIFrameTests@3bcd05cb]" name="verifySandboxFrameButton" class="com.Internet.Tests.AdvancedIFrameTests"/>
-        <method signature="AdvancedShadowDomElementTests.openDropdownPage()[pri:1, instance:com.Internet.Tests.AdvancedShadowDomElementTests@5c86dbc5]" name="openDropdownPage" class="com.Internet.Tests.AdvancedShadowDomElementTests"/>
-        <method signature="AdvancedShadowDomElementTests.handleShadowRootElement()[pri:2, instance:com.Internet.Tests.AdvancedShadowDomElementTests@5c86dbc5]" name="handleShadowRootElement" class="com.Internet.Tests.AdvancedShadowDomElementTests"/>
+        <method signature="AutoCompleteTests.testAutoCompleteFunctionalityWithComparingFirstCharacter()[pri:2, instance:com.Internet.Tests.AutoCompleteTests@21d03963]" name="testAutoCompleteFunctionalityWithComparingFirstCharacter" class="com.Internet.Tests.AutoCompleteTests"/>
+        <method signature="AutoCompleteTests.testAutoCompleteFunctionalityWithExactFruitName()[pri:2, instance:com.Internet.Tests.AutoCompleteTests@21d03963]" name="testAutoCompleteFunctionalityWithExactFruitName" class="com.Internet.Tests.AutoCompleteTests"/>
       </group> <!-- regression -->
-      <group name="smoke">
-        <method signature="AddDeleteTests.verifyAddDeleteElementPageIsOpened()[pri:0, instance:com.Internet.Tests.AddDeleteTests@5c7933ad]" name="verifyAddDeleteElementPageIsOpened" class="com.Internet.Tests.AddDeleteTests"/>
-        <method signature="AddDeleteTests.verifyAddElementFunctionality()[pri:0, instance:com.Internet.Tests.AddDeleteTests@5c7933ad]" name="verifyAddElementFunctionality" class="com.Internet.Tests.AddDeleteTests"/>
-        <method signature="DropDownTest.verifyOptionSelectionUsingValue()[pri:0, instance:com.Internet.Tests.DropDownTest@15d49048]" name="verifyOptionSelectionUsingValue" class="com.Internet.Tests.DropDownTest"/>
-        <method signature="DropDownTest.verifyOptionSelectionUsingVisibleText()[pri:0, instance:com.Internet.Tests.DropDownTest@15d49048]" name="verifyOptionSelectionUsingVisibleText" class="com.Internet.Tests.DropDownTest"/>
-        <method signature="AdvancedIFrameTests.verifySandboxFrameButton()[pri:2, instance:com.Internet.Tests.AdvancedIFrameTests@3bcd05cb]" name="verifySandboxFrameButton" class="com.Internet.Tests.AdvancedIFrameTests"/>
-        <method signature="AdvancedShadowDomElementTests.handleShadowRootElement()[pri:2, instance:com.Internet.Tests.AdvancedShadowDomElementTests@5c86dbc5]" name="handleShadowRootElement" class="com.Internet.Tests.AdvancedShadowDomElementTests"/>
-      </group> <!-- smoke -->
     </groups>
-    <test started-at="2026-12-18T21:25:36 IST" name="Advanced iframe Test" finished-at="2026-12-18T21:26:01 IST" duration-ms="25881">
-      <class name="com.Internet.Tests.AdvancedIFrameTests">
-        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:com.Internet.Tests.AdvancedIFrameTests@3bcd05cb]" started-at="2026-12-18T21:25:36 IST" name="setup" finished-at="2026-12-18T21:25:50 IST" duration-ms="14056" status="PASS">
+    <test started-at="2026-12-21T19:12:38 IST" name="Default test" finished-at="2026-12-21T19:13:52 IST" duration-ms="74345">
+      <class name="com.Internet.Tests.AutoCompleteTests">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:com.Internet.Tests.AutoCompleteTests@21d03963]" started-at="2026-12-21T19:12:38 IST" name="setup" finished-at="2026-12-21T19:13:14 IST" duration-ms="35982" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -35,26 +20,26 @@
             </param>
             <param index="1">
               <value>
-                <![CDATA[chrome]]>
+                <![CDATA[chromium]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method is-config="true" signature="openAddAdvancedIFramePage()[pri:0, instance:com.Internet.Tests.AdvancedIFrameTests@3bcd05cb]" started-at="2026-12-18T21:25:50 IST" name="openAddAdvancedIFramePage" finished-at="2026-12-18T21:25:51 IST" duration-ms="953" status="PASS">
+        <test-method is-config="true" signature="openTheAutoCompeltePage()[pri:0, instance:com.Internet.Tests.AutoCompleteTests@21d03963]" started-at="2026-12-21T19:13:14 IST" name="openTheAutoCompeltePage" finished-at="2026-12-21T19:13:15 IST" duration-ms="1180" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- openAddAdvancedIFramePage -->
-        <test-method signature="openAdvancedIframePage()[pri:1, instance:com.Internet.Tests.AdvancedIFrameTests@3bcd05cb]" started-at="2026-12-18T21:25:51 IST" name="openAdvancedIframePage" finished-at="2026-12-18T21:25:51 IST" duration-ms="4" status="PASS">
+        </test-method> <!-- openTheAutoCompeltePage -->
+        <test-method signature="testAutoCompleteFunctionalityWithComparingFirstCharacter()[pri:2, instance:com.Internet.Tests.AutoCompleteTests@21d03963]" started-at="2026-12-21T19:13:15 IST" name="testAutoCompleteFunctionalityWithComparingFirstCharacter" finished-at="2026-12-21T19:13:19 IST" duration-ms="4296" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- openAdvancedIframePage -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.Internet.Tests.AdvancedIFrameTests@3bcd05cb]" started-at="2026-12-18T21:25:51 IST" name="tearDown" finished-at="2026-12-18T21:25:52 IST" duration-ms="1289" status="PASS">
+        </test-method> <!-- testAutoCompleteFunctionalityWithComparingFirstCharacter -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.Internet.Tests.AutoCompleteTests@21d03963]" started-at="2026-12-21T19:13:19 IST" name="tearDown" finished-at="2026-12-21T19:13:20 IST" duration-ms="583" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:com.Internet.Tests.AdvancedIFrameTests@3bcd05cb]" started-at="2026-12-18T21:25:52 IST" name="setup" finished-at="2026-12-18T21:25:59 IST" duration-ms="6531" status="PASS">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:com.Internet.Tests.AutoCompleteTests@21d03963]" started-at="2026-12-21T19:13:20 IST" name="setup" finished-at="2026-12-21T19:13:51 IST" duration-ms="31617" status="FAIL">
           <params>
             <param index="0">
               <value>
@@ -63,262 +48,184 @@
             </param>
             <param index="1">
               <value>
-                <![CDATA[chrome]]>
+                <![CDATA[chromium]]>
               </value>
             </param>
           </params>
+          <exception class="com.microsoft.playwright.TimeoutError">
+            <message>
+              <![CDATA[Error {
+  message='Timeout 30000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 30000ms exceeded.
+    at _ProgressController.run (C:\Users\Nikita\AppData\Local\Temp\playwright-java-13417025031698486246\package\lib\coreBundle.js:13324:32)
+    at DispatcherConnection.dispatch (C:\Users\Nikita\AppData\Local\Temp\playwright-java-13417025031698486246\package\lib\coreBundle.js:20521:44)
+}
+Call log:
+-   - navigating to "https://the-internet.herokuapp.com/", waiting until "load"
+]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[com.microsoft.playwright.TimeoutError: Error {
+  message='Timeout 30000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 30000ms exceeded.
+    at _ProgressController.run (C:\Users\Nikita\AppData\Local\Temp\playwright-java-13417025031698486246\package\lib\coreBundle.js:13324:32)
+    at DispatcherConnection.dispatch (C:\Users\Nikita\AppData\Local\Temp\playwright-java-13417025031698486246\package\lib\coreBundle.js:20521:44)
+}
+Call log:
+-   - navigating to "https://the-internet.herokuapp.com/", waiting until "load"
+
+at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:52)
+at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:167)
+at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:142)
+at com.microsoft.playwright.impl.FrameImpl.navigateImpl(FrameImpl.java:434)
+at com.microsoft.playwright.impl.PageImpl.navigate(PageImpl.java:980)
+at com.microsoft.playwright.impl.PageImpl.navigate(PageImpl.java:41)
+at com.microsoft.playwright.Page.navigate(Page.java:5805)
+at com.Internet.TestBase.BaseClass.setup(BaseClass.java:149)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:846)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:611)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:744)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: com.microsoft.playwright.TimeoutError: Error {
+  message='Timeout 30000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 30000ms exceeded.
+    at _ProgressController.run (C:\Users\Nikita\AppData\Local\Temp\playwright-java-13417025031698486246\package\lib\coreBundle.js:13324:32)
+    at DispatcherConnection.dispatch (C:\Users\Nikita\AppData\Local\Temp\playwright-java-13417025031698486246\package\lib\coreBundle.js:20521:44)
+}
+Call log:
+-   - navigating to "https://the-internet.herokuapp.com/", waiting until "load"
+
+at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:306)
+at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:261)
+at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:162)
+... 36 more
+]]>
+            </full-stacktrace>
+          </exception> <!-- com.microsoft.playwright.TimeoutError -->
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method is-config="true" signature="openAddAdvancedIFramePage()[pri:0, instance:com.Internet.Tests.AdvancedIFrameTests@3bcd05cb]" started-at="2026-12-18T21:25:59 IST" name="openAddAdvancedIFramePage" finished-at="2026-12-18T21:25:59 IST" duration-ms="851" status="PASS">
+        <test-method is-config="true" signature="openTheAutoCompeltePage()[pri:0, instance:com.Internet.Tests.AutoCompleteTests@21d03963]" started-at="2026-12-21T19:13:51 IST" name="openTheAutoCompeltePage" finished-at="2026-12-21T19:13:51 IST" duration-ms="0" status="SKIP">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- openAddAdvancedIFramePage -->
-        <test-method signature="verifySandboxFrameButton()[pri:2, instance:com.Internet.Tests.AdvancedIFrameTests@3bcd05cb]" started-at="2026-12-18T21:25:59 IST" name="verifySandboxFrameButton" finished-at="2026-12-18T21:26:00 IST" duration-ms="1109" status="PASS">
+        </test-method> <!-- openTheAutoCompeltePage -->
+        <test-method signature="testAutoCompleteFunctionalityWithExactFruitName()[pri:2, instance:com.Internet.Tests.AutoCompleteTests@21d03963]" started-at="2026-12-21T19:13:51 IST" name="testAutoCompleteFunctionalityWithExactFruitName" finished-at="2026-12-21T19:13:51 IST" duration-ms="1" status="SKIP">
+          <exception class="com.microsoft.playwright.TimeoutError">
+            <message>
+              <![CDATA[Error {
+  message='Timeout 30000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 30000ms exceeded.
+    at _ProgressController.run (C:\Users\Nikita\AppData\Local\Temp\playwright-java-13417025031698486246\package\lib\coreBundle.js:13324:32)
+    at DispatcherConnection.dispatch (C:\Users\Nikita\AppData\Local\Temp\playwright-java-13417025031698486246\package\lib\coreBundle.js:20521:44)
+}
+Call log:
+-   - navigating to "https://the-internet.herokuapp.com/", waiting until "load"
+]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[com.microsoft.playwright.TimeoutError: Error {
+  message='Timeout 30000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 30000ms exceeded.
+    at _ProgressController.run (C:\Users\Nikita\AppData\Local\Temp\playwright-java-13417025031698486246\package\lib\coreBundle.js:13324:32)
+    at DispatcherConnection.dispatch (C:\Users\Nikita\AppData\Local\Temp\playwright-java-13417025031698486246\package\lib\coreBundle.js:20521:44)
+}
+Call log:
+-   - navigating to "https://the-internet.herokuapp.com/", waiting until "load"
+
+at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:52)
+at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:167)
+at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:142)
+at com.microsoft.playwright.impl.FrameImpl.navigateImpl(FrameImpl.java:434)
+at com.microsoft.playwright.impl.PageImpl.navigate(PageImpl.java:980)
+at com.microsoft.playwright.impl.PageImpl.navigate(PageImpl.java:41)
+at com.microsoft.playwright.Page.navigate(Page.java:5805)
+at com.Internet.TestBase.BaseClass.setup(BaseClass.java:149)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:846)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:611)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:744)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: com.microsoft.playwright.TimeoutError: Error {
+  message='Timeout 30000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 30000ms exceeded.
+    at _ProgressController.run (C:\Users\Nikita\AppData\Local\Temp\playwright-java-13417025031698486246\package\lib\coreBundle.js:13324:32)
+    at DispatcherConnection.dispatch (C:\Users\Nikita\AppData\Local\Temp\playwright-java-13417025031698486246\package\lib\coreBundle.js:20521:44)
+}
+Call log:
+-   - navigating to "https://the-internet.herokuapp.com/", waiting until "load"
+
+at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:306)
+at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:261)
+at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:162)
+... 36 more
+]]>
+            </full-stacktrace>
+          </exception> <!-- com.microsoft.playwright.TimeoutError -->
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- verifySandboxFrameButton -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.Internet.Tests.AdvancedIFrameTests@3bcd05cb]" started-at="2026-12-18T21:26:00 IST" name="tearDown" finished-at="2026-12-18T21:26:01 IST" duration-ms="954" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-      </class> <!-- com.Internet.Tests.AdvancedIFrameTests -->
-    </test> <!-- Advanced iframe Test -->
-    <test started-at="2026-12-18T21:25:36 IST" name="Drop Down Test" finished-at="2026-12-18T21:26:08 IST" duration-ms="32470">
-      <class name="com.Internet.Tests.DropDownTest">
-        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:com.Internet.Tests.DropDownTest@15d49048]" started-at="2026-12-18T21:25:36 IST" name="setup" finished-at="2026-12-18T21:25:49 IST" duration-ms="13111" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[windows]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[chrome]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method is-config="true" signature="openDropDownPage()[pri:0, instance:com.Internet.Tests.DropDownTest@15d49048]" started-at="2026-12-18T21:25:49 IST" name="openDropDownPage" finished-at="2026-12-18T21:25:50 IST" duration-ms="1402" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- openDropDownPage -->
-        <test-method signature="openDropdownPage()[pri:0, instance:com.Internet.Tests.DropDownTest@15d49048]" started-at="2026-12-18T21:25:50 IST" name="openDropdownPage" finished-at="2026-12-18T21:25:50 IST" duration-ms="57" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- openDropdownPage -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.Internet.Tests.DropDownTest@15d49048]" started-at="2026-12-18T21:25:50 IST" name="tearDown" finished-at="2026-12-18T21:25:52 IST" duration-ms="1905" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:com.Internet.Tests.DropDownTest@15d49048]" started-at="2026-12-18T21:25:52 IST" name="setup" finished-at="2026-12-18T21:25:58 IST" duration-ms="6181" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[windows]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[chrome]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method is-config="true" signature="openDropDownPage()[pri:0, instance:com.Internet.Tests.DropDownTest@15d49048]" started-at="2026-12-18T21:25:58 IST" name="openDropDownPage" finished-at="2026-12-18T21:25:59 IST" duration-ms="961" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- openDropDownPage -->
-        <test-method signature="verifyOptionSelectionUsingValue()[pri:0, instance:com.Internet.Tests.DropDownTest@15d49048]" started-at="2026-12-18T21:25:59 IST" name="verifyOptionSelectionUsingValue" finished-at="2026-12-18T21:26:00 IST" duration-ms="277" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyOptionSelectionUsingValue -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.Internet.Tests.DropDownTest@15d49048]" started-at="2026-12-18T21:26:00 IST" name="tearDown" finished-at="2026-12-18T21:26:02 IST" duration-ms="1934" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:com.Internet.Tests.DropDownTest@15d49048]" started-at="2026-12-18T21:26:02 IST" name="setup" finished-at="2026-12-18T21:26:06 IST" duration-ms="4448" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[windows]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[chrome]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method is-config="true" signature="openDropDownPage()[pri:0, instance:com.Internet.Tests.DropDownTest@15d49048]" started-at="2026-12-18T21:26:06 IST" name="openDropDownPage" finished-at="2026-12-18T21:26:07 IST" duration-ms="767" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- openDropDownPage -->
-        <test-method signature="verifyOptionSelectionUsingVisibleText()[pri:0, instance:com.Internet.Tests.DropDownTest@15d49048]" started-at="2026-12-18T21:26:07 IST" name="verifyOptionSelectionUsingVisibleText" finished-at="2026-12-18T21:26:07 IST" duration-ms="214" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyOptionSelectionUsingVisibleText -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.Internet.Tests.DropDownTest@15d49048]" started-at="2026-12-18T21:26:07 IST" name="tearDown" finished-at="2026-12-18T21:26:08 IST" duration-ms="1043" status="PASS">
+        </test-method> <!-- testAutoCompleteFunctionalityWithExactFruitName -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.Internet.Tests.AutoCompleteTests@21d03963]" started-at="2026-12-21T19:13:51 IST" name="tearDown" finished-at="2026-12-21T19:13:52 IST" duration-ms="525" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-      </class> <!-- com.Internet.Tests.DropDownTest -->
-    </test> <!-- Drop Down Test -->
-    <test started-at="2026-12-18T21:25:36 IST" name="Advanced shadow DOM elements Test" finished-at="2026-12-18T21:26:08 IST" duration-ms="32605">
-      <class name="com.Internet.Tests.AdvancedShadowDomElementTests">
-        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:com.Internet.Tests.AdvancedShadowDomElementTests@5c86dbc5]" started-at="2026-12-18T21:25:36 IST" name="setup" finished-at="2026-12-18T21:25:52 IST" duration-ms="16226" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[windows]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[chrome]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method is-config="true" signature="openAdvancedShadowDomPage()[pri:0, instance:com.Internet.Tests.AdvancedShadowDomElementTests@5c86dbc5]" started-at="2026-12-18T21:25:52 IST" name="openAdvancedShadowDomPage" finished-at="2026-12-18T21:25:52 IST" duration-ms="561" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- openAdvancedShadowDomPage -->
-        <test-method signature="openDropdownPage()[pri:1, instance:com.Internet.Tests.AdvancedShadowDomElementTests@5c86dbc5]" started-at="2026-12-18T21:25:52 IST" name="openDropdownPage" finished-at="2026-12-18T21:25:52 IST" duration-ms="3" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- openDropdownPage -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.Internet.Tests.AdvancedShadowDomElementTests@5c86dbc5]" started-at="2026-12-18T21:25:52 IST" name="tearDown" finished-at="2026-12-18T21:25:53 IST" duration-ms="859" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:com.Internet.Tests.AdvancedShadowDomElementTests@5c86dbc5]" started-at="2026-12-18T21:25:53 IST" name="setup" finished-at="2026-12-18T21:26:01 IST" duration-ms="7301" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[windows]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[chrome]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method is-config="true" signature="openAdvancedShadowDomPage()[pri:0, instance:com.Internet.Tests.AdvancedShadowDomElementTests@5c86dbc5]" started-at="2026-12-18T21:26:01 IST" name="openAdvancedShadowDomPage" finished-at="2026-12-18T21:26:01 IST" duration-ms="645" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- openAdvancedShadowDomPage -->
-        <test-method signature="handleShadowRootElement()[pri:2, instance:com.Internet.Tests.AdvancedShadowDomElementTests@5c86dbc5]" started-at="2026-12-18T21:26:01 IST" name="handleShadowRootElement" finished-at="2026-12-18T21:26:07 IST" duration-ms="5582" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- handleShadowRootElement -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.Internet.Tests.AdvancedShadowDomElementTests@5c86dbc5]" started-at="2026-12-18T21:26:07 IST" name="tearDown" finished-at="2026-12-18T21:26:08 IST" duration-ms="1329" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-      </class> <!-- com.Internet.Tests.AdvancedShadowDomElementTests -->
-    </test> <!-- Advanced shadow DOM elements Test -->
-    <test started-at="2026-12-18T21:25:36 IST" name="Add and Delete Test" finished-at="2026-12-18T21:26:14 IST" duration-ms="38359">
-      <class name="com.Internet.Tests.AddDeleteTests">
-        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:com.Internet.Tests.AddDeleteTests@5c7933ad]" started-at="2026-12-18T21:25:36 IST" name="setup" finished-at="2026-12-18T21:25:54 IST" duration-ms="18222" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[windows]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[chrome]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method is-config="true" signature="openAddDeleteElementPage()[pri:0, instance:com.Internet.Tests.AddDeleteTests@5c7933ad]" started-at="2026-12-18T21:25:54 IST" name="openAddDeleteElementPage" finished-at="2026-12-18T21:25:55 IST" duration-ms="890" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- openAddDeleteElementPage -->
-        <test-method signature="verifyAddDeleteElementPageIsOpened()[pri:0, instance:com.Internet.Tests.AddDeleteTests@5c7933ad]" started-at="2026-12-18T21:25:55 IST" name="verifyAddDeleteElementPageIsOpened" finished-at="2026-12-18T21:25:55 IST" duration-ms="3" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyAddDeleteElementPageIsOpened -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.Internet.Tests.AddDeleteTests@5c7933ad]" started-at="2026-12-18T21:25:55 IST" name="tearDown" finished-at="2026-12-18T21:26:02 IST" duration-ms="6711" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:com.Internet.Tests.AddDeleteTests@5c7933ad]" started-at="2026-12-18T21:26:02 IST" name="setup" finished-at="2026-12-18T21:26:06 IST" duration-ms="4456" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[windows]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[chrome]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method is-config="true" signature="openAddDeleteElementPage()[pri:0, instance:com.Internet.Tests.AddDeleteTests@5c7933ad]" started-at="2026-12-18T21:26:06 IST" name="openAddDeleteElementPage" finished-at="2026-12-18T21:26:07 IST" duration-ms="745" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- openAddDeleteElementPage -->
-        <test-method signature="verifyAddElementFunctionality()[pri:0, instance:com.Internet.Tests.AddDeleteTests@5c7933ad]" started-at="2026-12-18T21:26:07 IST" name="verifyAddElementFunctionality" finished-at="2026-12-18T21:26:07 IST" duration-ms="589" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyAddElementFunctionality -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.Internet.Tests.AddDeleteTests@5c7933ad]" started-at="2026-12-18T21:26:07 IST" name="tearDown" finished-at="2026-12-18T21:26:08 IST" duration-ms="876" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:com.Internet.Tests.AddDeleteTests@5c7933ad]" started-at="2026-12-18T21:26:08 IST" name="setup" finished-at="2026-12-18T21:26:12 IST" duration-ms="4123" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[windows]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[chrome]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method is-config="true" signature="openAddDeleteElementPage()[pri:0, instance:com.Internet.Tests.AddDeleteTests@5c7933ad]" started-at="2026-12-18T21:26:12 IST" name="openAddDeleteElementPage" finished-at="2026-12-18T21:26:13 IST" duration-ms="765" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- openAddDeleteElementPage -->
-        <test-method signature="verifyDeleteElementFunctionality()[pri:0, instance:com.Internet.Tests.AddDeleteTests@5c7933ad]" started-at="2026-12-18T21:26:13 IST" name="verifyDeleteElementFunctionality" finished-at="2026-12-18T21:26:13 IST" duration-ms="241" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyDeleteElementFunctionality -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.Internet.Tests.AddDeleteTests@5c7933ad]" started-at="2026-12-18T21:26:13 IST" name="tearDown" finished-at="2026-12-18T21:26:14 IST" duration-ms="581" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-      </class> <!-- com.Internet.Tests.AddDeleteTests -->
-    </test> <!-- Add and Delete Test -->
-  </suite> <!-- Suite -->
+      </class> <!-- com.Internet.Tests.AutoCompleteTests -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
 </testng-results>

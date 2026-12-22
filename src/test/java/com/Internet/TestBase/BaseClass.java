@@ -22,6 +22,7 @@ import org.testng.annotations.Parameters;
 import com.Internet.Page.AddDeletePage;
 import com.Internet.Page.AdvancedFramesPage;
 import com.Internet.Page.AdvancedShadowRootPage;
+import com.Internet.Page.AutocompleteTextBoxPage;
 import com.Internet.Page.DropDownPage;
 import com.Internet.Page.HomepagePage;
 import com.microsoft.playwright.Browser;
@@ -50,6 +51,7 @@ public class BaseClass {
 	protected AdvancedFramesPage adviframePage;
 	protected AdvancedShadowRootPage advShadowRoot;
 	protected DropDownPage dropDownPage;
+	protected AutocompleteTextBoxPage autocomplete;
 
 	// ThreadLocal getters
 	public static Playwright getPlaywright() {
@@ -71,23 +73,22 @@ public class BaseClass {
 	// Setup before every test method
 	@BeforeMethod(alwaysRun = true)
 	@Parameters({ "os", "browser" })
-	public void setup(@Optional("windows") String os, @Optional("chromium") String browserName) throws Exception {
-
+	public void setup(@Optional("windows") String os, @Optional("chromium") String browserName) throws Exception 
+	{
 		log = LogManager.getLogger(getClass());
 
 		prop = new Properties();
-
-		try (FileReader file = new FileReader("src/test/resources/config.properties")) {
-
+		try (FileReader file = new FileReader("src/test/resources/config.properties")) 
+		 {
 			prop.load(file);
-		}
+		 } 
 
 		// 1. Create Playwright
 		Playwright playwright = Playwright.create();
 		threadLocalPlaywright.set(playwright);
 
 		// 2. Launch browser
-		LaunchOptions launchOptions = new LaunchOptions().setHeadless(true);
+		LaunchOptions launchOptions = new LaunchOptions().setHeadless(false);
 
 		Browser browser;
 

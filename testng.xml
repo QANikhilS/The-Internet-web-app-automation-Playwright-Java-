@@ -37,6 +37,19 @@
 			</classes>
 	</test>
 
+
+	<test name="AutoComplete Test">
+		<parameter name="os" value="windows" />
+		<parameter name="browser" value="chrome" />
+		<classes>
+	<class name="com.Internet.Tests.AutoCompleteTests" />
+			</classes>
+	</test>
+
+
+
+
+
 	<!-- Test -->
 </suite>
 <!-- Suite -->

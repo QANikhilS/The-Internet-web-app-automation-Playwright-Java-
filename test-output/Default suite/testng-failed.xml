@@ -3,14 +3,14 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="com.Internet.Tests.AddDeleteTests">
+      <class name="com.Internet.Tests.AutoCompleteTests">
         <methods>
-          <include name="openAddDeleteElementPage"/>
           <include name="setup"/>
-          <include name="verifyAddDeleteElementPageIsOpened"/>
+          <include name="testAutoCompleteFunctionalityWithExactFruitName"/>
           <include name="tearDown"/>
+          <include name="openTheAutoCompeltePage"/>
         </methods>
-      </class> <!-- com.Internet.Tests.AddDeleteTests -->
+      </class> <!-- com.Internet.Tests.AutoCompleteTests -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
